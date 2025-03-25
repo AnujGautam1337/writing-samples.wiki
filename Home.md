@@ -1,5 +1,5 @@
 # Heading 1
-
+![](https://github.com/AnujGautam1337/writing-samples/blob/main/Blog%20Banner.jpg)
 
 ## Heading 2
 
