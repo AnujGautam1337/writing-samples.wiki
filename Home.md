@@ -15,7 +15,7 @@
 | col1 | col2| col3 |
 --- | --- | ---
 
-### Heading 3
+### Referring this to the table of content
 
 Welcome to the writing-samples wiki!
 [anuj13gautam@gmail.com](mailto:anuj13gautam@gmail.com)
