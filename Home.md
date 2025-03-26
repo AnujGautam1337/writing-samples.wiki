@@ -12,8 +12,8 @@
 
 ## Heading 2
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=mVDvKsAN2o4">
-         <img src="https://github.com/AnujGautam1337/writing-samples/blob/main/Blog%20Banner.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=mVDvKsAN2o4k">
+         <img src="https://img.youtube.com/vi/mVDvKsAN2o4/0.jpg" style="width:100%;">
       </a>
 </div>
 
