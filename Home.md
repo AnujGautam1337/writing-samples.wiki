@@ -11,6 +11,11 @@
 ![](https://github.com/AnujGautam1337/writing-samples/blob/main/Blog%20Banner.jpg)
 
 ## Heading 2
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=mVDvKsAN2o4">
+         <img src="https://github.com/AnujGautam1337/writing-samples/blob/main/Blog%20Banner.jpg" style="width:100%;">
+      </a>
+</div>
 
 | col1 | col2| col3 |
 --- | --- | ---
